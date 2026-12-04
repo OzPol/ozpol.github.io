@@ -1,0 +1,129 @@
+- id: languages
+  label: "Languages"
+  icon: file
+  color: teal
+  tools:
+    - {name: "Python", mark: "Py", url: "https://www.python.org/"}
+    - {name: "SQL", mark: "SQL", url: "https://www.postgresql.org/docs/current/tutorial-sql.html"}
+    - {name: "C++", mark: "C++", url: "https://isocpp.org/"}
+    - {name: "R", mark: "R", url: "https://www.r-project.org/"}
+    - {name: "MATLAB", mark: "M", url: "https://www.mathworks.com/products/matlab.html"}
+    - {name: "JavaScript", mark: "JS", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript"}
+    - {name: "Cypher", mark: "Cy", url: "https://neo4j.com/docs/cypher-manual/current/"}
+    - {name: "VHDL", mark: "HDL", url: "https://standards.ieee.org/ieee/1076/5179/"}
+    - {name: "Bash", mark: "Sh", url: "https://www.gnu.org/software/bash/"}
+- id: computation
+  label: "Numerical Computing & ML"
+  icon: graph
+  color: jade
+  tools:
+    - {name: "NumPy", mark: "Np", url: "https://github.com/numpy/numpy"}
+    - {name: "SciPy", mark: "Sp", url: "https://github.com/scipy/scipy"}
+    - {name: "pandas", mark: "pd", url: "https://github.com/pandas-dev/pandas"}
+    - {name: "CVXPY", mark: "CVX", url: "https://www.cvxpy.org/"}
+    - {name: "OSQP", mark: "OQ", url: "https://osqp.org/"}
+    - {name: "Clarabel", mark: "Cl", url: "https://clarabel.org/"}
+    - {name: "Matplotlib", mark: "Mpl", url: "https://matplotlib.org/"}
+    - {name: "TensorFlow", mark: "TF", url: "https://www.tensorflow.org/"}
+    - {name: "Jupyter Notebook", mark: "Jn", url: "https://jupyter.org/"}
+- id: robotics
+  label: "Robotics & Control"
+  icon: uav
+  color: ocean
+  tools:
+    - {name: "ROS", mark: "ROS", url: "https://www.ros.org/"}
+    - {name: "Gazebo", mark: "Gz", url: "https://gazebosim.org/"}
+    - {name: "GTSAM", mark: "GT", url: "https://github.com/borglab/gtsam"}
+    - {name: "LIO-SAM", mark: "LIO", url: "https://github.com/TixiaoShan/LIO-SAM"}
+    - {name: "LVI-SAM", mark: "LVI", url: "https://github.com/TixiaoShan/LVI-SAM"}
+    - {name: "Model Predictive Control Toolbox", mark: "MPC", url: "https://www.mathworks.com/products/model-predictive-control.html"}
+- id: hardware
+  label: "FPGA & Architecture"
+  icon: chip
+  color: ochre
+  tools:
+    - {name: "gem5", mark: "g5", url: "https://www.gem5.org/"}
+    - {name: "GHDL", mark: "GH", url: "https://github.com/ghdl/ghdl"}
+    - {name: "QuestaSim", mark: "Qs", url: "https://eda.sw.siemens.com/en-US/ic/questa/"}
+    - {name: "AMD Vivado", mark: "Vi", url: "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html"}
+    - {name: "Kria KV260", mark: "KV", url: "https://www.amd.com/en/products/system-on-modules/kria/k26/kv260-vision-starter-kit.html"}
+- id: development
+  label: "Development & Infrastructure"
+  icon: layers
+  color: iris
+  tools:
+    - {name: "Git", mark: "Git", url: "https://git-scm.com/"}
+    - {name: "Git Bash", mark: "GB", url: "https://gitforwindows.org/"}
+    - {name: "GitHub", mark: "GH", url: "https://github.com/"}
+    - {name: "GitHub Actions", mark: "GA", url: "https://docs.github.com/en/actions"}
+    - {name: "Docker", mark: "Dk", url: "https://www.docker.com/"}
+    - {name: "Conda", mark: "Co", url: "https://docs.conda.io/"}
+    - {name: "Poetry", mark: "Po", url: "https://python-poetry.org/"}
+    - {name: "Ubuntu", mark: "Ub", url: "https://ubuntu.com/"}
+    - {name: "Windows Subsystem for Linux", mark: "WSL", url: "https://learn.microsoft.com/en-us/windows/wsl/"}
+    - {name: "Visual Studio Code", mark: "VS", url: "https://code.visualstudio.com/"}
+    - {name: "Visual Studio", mark: "VS", url: "https://visualstudio.microsoft.com/"}
+    - {name: "PyCharm", mark: "PC", url: "https://www.jetbrains.com/pycharm/"}
+    - {name: "IntelliJ IDEA", mark: "IJ", url: "https://www.jetbrains.com/idea/"}
+    - {name: "CLion", mark: "CL", url: "https://www.jetbrains.com/clion/"}
+    - {name: "Postman", mark: "Pm", url: "https://www.postman.com/"}
+    - {name: "SonarQube", mark: "SQ", url: "https://www.sonarsource.com/products/sonarqube/"}
+    - {name: "Jaeger", mark: "Jg", url: "https://www.jaegertracing.io/"}
+    - {name: "FFmpeg", mark: "FF", url: "https://ffmpeg.org/"}
+- id: software-data
+  label: "Web, Data & Cloud"
+  icon: graph
+  color: teal
+  tools:
+    - {name: "React", mark: "R", url: "https://react.dev/"}
+    - {name: "Next.js", mark: "Nx", url: "https://nextjs.org/"}
+    - {name: "Node.js", mark: "JS", url: "https://nodejs.org/"}
+    - {name: "Flask", mark: "Fl", url: "https://flask.palletsprojects.com/"}
+    - {name: "PostgreSQL", mark: "PG", url: "https://www.postgresql.org/"}
+    - {name: "Neo4j", mark: "N4", url: "https://neo4j.com/"}
+    - {name: "MongoDB", mark: "Mg", url: "https://www.mongodb.com/"}
+    - {name: "Oracle VM", mark: "OVM", url: "https://www.oracle.com/virtualization/"}
+    - {name: "HiperGator", mark: "UF", url: "https://it.ufl.edu/rc/hipergator/"}
+    - {name: "AWS", mark: "AWS", url: "https://aws.amazon.com/"}
+    - {name: "Heroku", mark: "Hk", url: "https://www.heroku.com/"}
+    - {name: "WordPress", mark: "WP", url: "https://wordpress.org/"}
+    - {name: "NetworkX", mark: "NX", url: "https://github.com/networkx/networkx"}
+    - {name: "Dash", mark: "Da", url: "https://github.com/plotly/dash"}
+    - {name: "Plotly", mark: "Pl", url: "https://plotly.com/python/"}
+    - {name: "Cytoscape.js", mark: "Cy", url: "https://js.cytoscape.org/"}
+    - {name: "MITRE ATT&CK", mark: "AT", url: "https://attack.mitre.org/"}
+- id: design-writing
+  label: "Design & Documentation"
+  icon: book
+  color: indigo
+  tools:
+    - {name: "Figma", mark: "Fg", url: "https://www.figma.com/"}
+    - {name: "Adobe Creative Cloud", mark: "CC", url: "https://www.adobe.com/creativecloud.html"}
+    - {name: "Canva", mark: "Ca", url: "https://www.canva.com/"}
+    - {name: "Obsidian", mark: "Ob", url: "https://obsidian.md/"}
+    - {name: "Obsidian Excalidraw", mark: "Ex", url: "https://github.com/zsviczian/obsidian-excalidraw-plugin"}
+    - {name: "draw.io", mark: "Dr", url: "https://www.drawio.com/"}
+    - {name: "Lucidchart", mark: "Lc", url: "https://www.lucidchart.com/"}
+    - {name: "Graphviz", mark: "GV", url: "https://graphviz.org/"}
+    - {name: "Markdown", mark: "MD", url: "https://commonmark.org/"}
+    - {name: "LaTeX", mark: "TeX", url: "https://www.latex-project.org/"}
+    - {name: "Mermaid", mark: "Mm", url: "https://mermaid.js.org/"}
+    - {name: "Miro", mark: "Mi", url: "https://miro.com/"}
+- id: operations
+  label: "Reporting & Business Systems"
+  icon: layers
+  color: ocean
+  tools:
+    - {name: "Tableau", mark: "Tb", url: "https://www.tableau.com/"}
+    - {name: "Power BI", mark: "BI", url: "https://www.microsoft.com/en-us/power-platform/products/power-bi"}
+    - {name: "Microsoft Report Builder", mark: "RB", url: "https://learn.microsoft.com/en-us/sql/reporting-services/report-builder/report-builder-in-sql-server"}
+    - {name: "Microsoft Excel", mark: "XL", url: "https://www.microsoft.com/en-us/microsoft-365/excel"}
+    - {name: "Microsoft PowerPoint", mark: "PP", url: "https://www.microsoft.com/en-us/microsoft-365/powerpoint"}
+    - {name: "Macola ERP", mark: "Mc", url: "https://www.ecisolutions.com/products/macola/"}
+    - {name: "WellSky", mark: "WS", url: "https://wellsky.com/"}
+    - {name: "ServTracker", mark: "ST", url: "https://caseworthy.com/platform/servtracker/"}
+    - {name: "Salesforce", mark: "SF", url: "https://www.salesforce.com/"}
+    - {name: "Jira", mark: "Ji", url: "https://www.atlassian.com/software/jira"}
+    - {name: "Confluence", mark: "Cf", url: "https://www.atlassian.com/software/confluence"}
+    - {name: "Trello", mark: "Tr", url: "https://trello.com/"}
+    - {name: "Tikit", mark: "Tk", url: "https://tikit.ai/"}
