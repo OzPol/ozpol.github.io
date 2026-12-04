@@ -1,0 +1,123 @@
+name: Ozlem Polat
+role: Electrical & Computer Engineering
+github: https://github.com/OzPol
+description: Paper notes and technical synthesis on autonomous systems, state estimation, cyber resilience, and computing.
+topics:
+  - id: resilience
+    label: Resilience
+    color: jade
+    icon: layers
+  - id: cybersecurity
+    label: Cybersecurity
+    color: iris
+    icon: shield
+  - id: architecture
+    label: Computer Architecture
+    color: ochre
+    icon: chip
+  - id: navigation
+    label: Navigation
+    color: ocean
+    icon: route
+  - id: uav
+    label: UAVs
+    color: indigo
+    icon: uav
+  - id: estimation
+    label: Control & Estimation
+    color: teal
+    icon: graph
+  - id: swarms
+    label: Multi-Agent Systems & Swarms
+    color: indigo
+    icon: graph
+    parent: navigation
+    secondary: true
+  - id: optimization
+    label: Algorithms & Optimization
+    color: ochre
+    icon: route
+    secondary: true
+  - id: signals
+    label: Signals & Systems
+    color: ocean
+    icon: wave
+    secondary: true
+  - id: ecological
+    label: Ecological Resilience
+    color: jade
+    icon: leaf
+    parent: resilience
+    secondary: true
+  - id: safe-learning
+    label: Safe Learning & Formal Methods
+    color: iris
+    icon: shield
+    parent: estimation
+    secondary: true
+  - id: ml-systems
+    label: Applied ML Systems
+    color: teal
+    icon: chip
+    parent: architecture
+    secondary: true
+  - id: wireless
+    label: Embedded Wireless & LoRa
+    color: ocean
+    icon: radio
+    parent: signals
+    secondary: true
+  - id: biological
+    label: Biological Resilience
+    color: teal
+    icon: leaf
+    parent: resilience
+    secondary: true
+  - id: cyber-resilience
+    label: Cyber Resilience
+    color: iris
+    icon: shield
+    parent: resilience
+    secondary: true
+  - id: social-resilience
+    label: Social Resilience
+    color: ocean
+    icon: graph
+    parent: resilience
+    secondary: true
+  - id: engineered-resilience
+    label: Engineered Systems Resilience
+    color: ochre
+    icon: layers
+    parent: resilience
+    secondary: true
+  - id: audio-dsp
+    label: Audio Processing & DSP
+    color: indigo
+    icon: wave
+    parent: signals
+    secondary: true
+methods:
+  - {id: graph-theory, label: Graph Theory}
+  - {id: linear-algebra, label: Linear Algebra}
+  - {id: mathematical-optimization, label: Mathematical Optimization}
+  - {id: state-estimation, label: State Estimation}
+  - {id: controller-design, label: Controller Design}
+  - {id: mpc, label: Model Predictive Control}
+  - {id: factor-graphs, label: Factor Graphs}
+  - {id: mdp, label: Markov Decision Processes (MDPs), keywords: [MDP]}
+  - {id: pomdp, label: Partially Observable MDPs (POMDPs), keywords: [POMDP]}
+  - {id: zero-sum-games, label: Zero-Sum Games}
+  - {id: time-frequency-analysis, label: Time–Frequency Analysis, keywords: ['time frequency', STFT]}
+  - {id: temporal-logic, label: Temporal Logic}
+  - {id: graph-search, label: Graph Search}
+  - {id: sampling-based-planning, label: Sampling-Based Planning}
+  - {id: multi-agent-pathfinding, label: Multi-Agent Pathfinding, keywords: [MAPF]}
+  - {id: consensus, label: Consensus}
+  - {id: coverage-control, label: Coverage Control}
+  - {id: task-assignment, label: Task Assignment}
+  - {id: bayesian-networks, label: Bayesian Networks}
+  - {id: finite-state-machines, label: Finite-State Machines, keywords: [FSM]}
+  - {id: resilience-measurement, label: Resilience Measurement}
+authorAliases:
+  'S. Noel': Steven Noel

@@ -1,0 +1,57 @@
+- date: 2025–present
+  type: Research
+  title: Graduate Research Assistant
+  organization: University of Florida
+  detail: Research on autonomous-system resilience and factor-graph state estimation with simulated lidar and camera measurements.
+  link: {label: Research overview, project: resilient-state-estimation}
+- date: 2026–present
+  type: Industry
+  title: Technology & Information Systems Administrator
+  organization: Senior Friendship Centers
+  detail: Administer enterprise applications and reporting systems. Lead data migrations, reporting improvements, and systems integration.
+- date: 2025–present
+  type: Education
+  title: Ph.D. in Electrical & Computer Engineering
+  organization: University of Florida
+  detail: In progress.
+- date: Summer 2025
+  type: Research
+  title: Computer Science Honors Thesis
+  organization: University of Florida
+  detail: Developed a graph-theoretic framework linking network architecture to mission-critical functions.
+  link: {label: CyberGator case study, project: cybergator}
+- date: 2024–2025
+  type: Teaching
+  title: Teaching Assistant
+  organization: University of Florida
+  detail: Mentored students in programming and developed a grading tool for an image-processing assignment.
+- date: 2023–2026
+  type: Industry
+  title: Data Analyst
+  organization: Senior Friendship Centers
+  detail: Built Python workflows to reconcile records across systems and developed analytics and reporting pipelines.
+- date: 2023–2025
+  type: Education
+  title: B.S. in Computer Science
+  organization: University of Florida
+  detail: Summa cum laude. Undergraduate work included algorithms, machine learning, and the cyber-resilience honors thesis.
+- date: 2020–2023
+  type: Industry
+  title: Chief Scientific Officer
+  organization: PPi Technologies Group
+  detail: Led product and business development and improved production efficiency, cutting waste from 25% to under 5%. Reduced raw material costs by 30% through vendor optimization and cost analysis.
+- date: 2020–2022
+  type: Education
+  title: Associate in Arts
+  organization: State College of Florida
+  detail: Summa cum laude. Honors Program Student of the Year.
+- date: 2016–2019
+  type: Industry
+  title: Product Development Manager
+  organization: PPi Technologies Group
+  detail: Formulated products and prepared safety and specification reports. Launched new products and production lines in three to six months, down from a two-year cycle.
+- date: 2011–2016
+  type: Industry
+  title: QA/QC Manager & Vendor Liaison
+  organization: PPi Technologies Group
+  detail: Developed quality protocols and worked on ERP data across five divisions and 17 production lines. Used unit costing and bills of materials to evaluate proposed products.
