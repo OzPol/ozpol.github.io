@@ -134,3 +134,48 @@ test('Duplicate citations fail the build', async t => {
   await assert.rejects(run(process.execPath, ['scripts/build.mjs'], { cwd: site }),
     error => error.code === 1 && error.stderr.includes('Invalid or duplicate citation metadata'));
 });
+
+test('Awards sync keeps distinct rows and exports only the public fields', async t => {
+  const site = await temporarySite(t);
+  const record = path.join(site, 'local-record.md');
+  await writeFile(record, `# Local record
+
+## Academic honors
+
+| Date | Award | Organization | Amount (USD) | Notes |
+| --- | --- | --- | ---: | --- |
+| Fall 2026 | First & Second Award | Foundation | $99 | Private reminder |
+| Fall 2026 | Third Award | Foundation | | |
+
+## Professional recognition
+
+| Date | Award | Organization |
+| --- | --- | --- |
+| | Service Award | Example Co. |
+
+### Record notes
+
+Personal details
+`);
+  await run(process.execPath, ['scripts/sync-awards.mjs', record], { cwd: site });
+  await run(process.execPath, ['scripts/build.mjs'], { cwd: site });
+  const content = await readFile(path.join(site, 'content/awards.md'), 'utf8');
+  const download = await readFile(path.join(site, 'dist/honors/awards.md'), 'utf8');
+  const html = await readFile(path.join(site, 'dist/index.html'), 'utf8');
+  assert.equal(download, content);
+  assert.match(content, /First & Second Award/);
+  assert.match(html, /First &amp; Second Award/);
+  assert.match(html, /Third Award/);
+  assert.match(html, /Service Award/);
+  assert.equal(html.match(/Fall 2026/g)?.length, 2);
+  assert.doesNotMatch(content + html, /\$99|Private reminder|Personal details|Amount \(USD\)/);
+});
+
+test('A repeated year is allowed, but a duplicate award row fails the build', async t => {
+  const site = await temporarySite(t);
+  const row = '| 2026 | Research Fellowship | University |';
+  await writeFile(path.join(site, 'content/awards.md'),
+    ['## Awards', '', '| Date | Award | Organization |', '| --- | --- | --- |', row, row].join('\n'));
+  await assert.rejects(run(process.execPath, ['scripts/build.mjs'], { cwd: site }),
+    error => error.code === 1 && error.stderr.includes('Incomplete or duplicate award'));
+});

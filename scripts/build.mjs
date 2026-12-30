@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import MarkdownIt from 'markdown-it';
 import katex from 'katex';
 import { parse } from 'yaml';
+import { publicAwardsMarkdown, readAwards } from './awards.mjs';
 import { archivePage, entryPage, layout, fusionDemo, escape } from './pages.mjs';
 import { crossingDemo, waveformsDemo } from './demos.mjs';
 import { researchGraph } from './research-graph.mjs';
@@ -15,7 +16,7 @@ const sourceDownload = process.argv.includes('--with-source-zip') ? 'downloads/R
 const content = path.join(root, 'content');
 const atlas = parse(await readFile(path.join(content, 'atlas.yaml'), 'utf8'));
 const experience = parse(await readFile(path.join(content, 'experience.yaml'), 'utf8'));
-const awards = parse(await readFile(path.join(content, 'awards.yaml'), 'utf8'));
+const awards = readAwards(await readFile(path.join(content, 'awards.md'), 'utf8'));
 const toolGroups = parse(await readFile(path.join(content, 'tools.yaml'), 'utf8'));
 const topicById = new Map(atlas.topics.map(topic => [topic.id, topic]));
 const methods = atlas.methods ?? [];
@@ -330,6 +331,7 @@ const katexCss = await readFile(path.join(packages, 'katex', 'dist', 'katex.min.
 await write('assets/katex.css', katexCss.replace(/,url\(fonts\/[^)]+\.(?:ttf|woff)\) format\("[^"]+"\)/g, ''));
 
 await write('.nojekyll', '');
+await write('honors/awards.md', publicAwardsMarkdown(awards));
 await write('index.html', layout({
   atlas, prefix: './', active: 'map', title: 'Research Atlas', description: atlas.description,
   body: archivePage({ atlas, stats, papers, syntheses, projects, methodStats, experience, awards, beyond, toolGroups }),

@@ -195,13 +195,18 @@ function experienceSection(experience) {
   </section>`;
 }
 
-function honorsSection(awards) {
+function honorsSection(groups) {
   return `<section class="portfolio-section" id="honors" aria-labelledby="honors-title">
-    <div class="section-heading"><h2 id="honors-title">Honors &amp; Awards</h2></div>
-    <ul class="awards-grid">${awards.map(award => `<li>
-      <h3>${escape(award.title)}</h3>${award.date ? `<span class="mono">${escape(award.date)}</span>` : ''}
-      ${award.detail ? `<p class="award-detail">${escape(award.detail)}</p>` : ''}
-    </li>`).join('')}</ul>
+    <div class="section-heading">
+      <h2 id="honors-title">Honors &amp; Awards</h2>
+      <a class="text-action" href="./honors/awards.md" download="awards.md" aria-label="Download honors and awards as Markdown">Markdown ${icon('download')}</a>
+    </div>
+    ${groups.map(({ label, awards }) => `<h3 class="award-group">${escape(label)}</h3>
+      <ul class="awards-grid">${awards.map(({ date, title, detail }) => `<li>
+        <h4>${escape(title)}</h4>
+        ${date ? `<span class="mono">${escape(date)}</span>` : ''}
+        ${title.startsWith(detail) ? '' : `<p class="award-detail">${escape(detail)}</p>`}
+      </li>`).join('')}</ul>`).join('')}
   </section>`;
 }
 
