@@ -1,6 +1,6 @@
 # Research Atlas
 
-Ozlem Polat’s personal research site. Markdown drives the paper library, synthesis pages, and project case studies. The topic map and experience timeline are generated from YAML.
+Ozlem Polat’s personal research site. Markdown drives the paper library, synthesis pages, project case studies, and honors and awards. The topic map and experience timeline are generated from YAML.
 
 ## Local build
 
@@ -33,6 +33,12 @@ The generated files also work on a project site under a repository path. All int
 
 Use `published: true` to add a reviewed note to the delivered site. A public GitHub repository exposes committed Markdown, including unpublished source. Keep whole-vault files, committee materials, transcripts, and drafts in an independent private vault or private repository. Copy only approved public notes into this repository.
 
+## Honors and awards
+
+[content/awards.md](content/awards.md) supplies the honors section and its Markdown download. Add one row per award under the relevant heading, newest first. Keep separate awards on separate rows, even if they came from the same organization. Record installments together under the original award. Use the exact date, term, or year you know. An undated entry can have an empty date cell.
+
+The public columns are `Date`, `Award`, and `Organization`. To maintain a more detailed record, keep a Markdown file outside the repository with the same headings and tables. You can append `Amount (USD)` and `Notes` columns to any table. Edit that private file first, then run `node scripts/sync-awards.mjs /path/to/private-record.md` to replace the public list. Review `git diff -- content/awards.md` before committing. Only the group headings and three public columns belong on GitHub.
+
 ## Code, figures, and media
 
 - Use standard Markdown headings, tables, and fenced code blocks with the language after the opening fence. Code blocks get a copy control. Use `$...$` for inline LaTeX and place `$$` on its own lines for display math.
@@ -46,6 +52,6 @@ Use `published: true` to add a reviewed note to the delivered site. A public Git
 
 Topic cards share a single map and library. The library has search, topic filters, reading order and date sorting, and shareable query URLs. Notes use short lead paragraphs, expandable evidence and method sections, and a citation rail. Start a synthesis with a research question and use tables when exact results matter. The theme tokens are defined in `src/assets/styles.css`.
 
-Add a case study under `content/projects/` with a title, short description, topics, project label, and any repository or media links. Use `content/experience.yaml` for individual roles and degrees in display order. The `type` field labels the card. Add honors and awards in `content/awards.yaml`.
+Add a case study under `content/projects/` with a title, short description, topics, project label, and any repository or media links. Use `content/experience.yaml` for individual roles and degrees in display order. The `type` field labels the card.
 
 Add a personal story or build to `content/beyond/` using `content/templates/beyond-the-lab.md`. Its `label` can be a collection such as Travel, Making & Hardware, or Music & Sound. An optional `figure` uses `src`, `alt`, and `caption`, with the image in `src/assets/beyond/`. Add a tool to a group in `content/tools.yaml` with its name, short visual mark, and official URL.
